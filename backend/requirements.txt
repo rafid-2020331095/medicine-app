@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai
+pydantic
+opencv-python
+torch 
+torchvision
+easyocr
+ultralytics
+python-multipart
